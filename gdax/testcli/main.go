@@ -23,7 +23,7 @@ import (
 )
 
 func main() {
-	ch, err := gdax.StartWatch(context.Background(), "BTC")
+	ch, err := gdax.StartWatch(context.Background(), "BTC-USD")
 	if err != nil {
 		panic(err)
 	}
